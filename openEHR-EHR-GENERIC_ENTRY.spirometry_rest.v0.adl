@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"2b72e542c413e31bd879704b12c2a388">
+		["MD5-CAM-1.0.1"] = <"6ea38269dc1ff0bc1b4760f9e37c86bb">
 		["build_uid"] = <"8a9981d2-a295-3271-b115-1211a4afe293">
 	>
 
@@ -680,12 +680,24 @@ definition
 					}
 					ELEMENT[at0061] occurrences matches {0..1} matches {    -- Dynamisk spirometri - Kvalitetsklass FEV1 ATS 2019
 						value matches {
-							DV_ORDINAL matches {*}
+							1|[local::at0119],
+							2|[local::at0120],
+							3|[local::at0121],
+							4|[local::at0122],
+							5|[local::at0123],
+							6|[local::at0124],
+							7|[local::at0125]
 						}
 					}
 					ELEMENT[at0062] occurrences matches {0..1} matches {    -- Dynamisk spirometri - Kvalitetsklass FVC ATS 2019
 						value matches {
-							DV_ORDINAL matches {*}
+							1|[local::at0126],
+							2|[local::at0127],
+							3|[local::at0128],
+							4|[local::at0129],
+							5|[local::at0130],
+							6|[local::at0131],
+							7|[local::at0132]
 						}
 					}
 					ELEMENT[at0063] occurrences matches {0..1} matches {    -- Dynamisk spirometri - FIV1/VC MAX-kvot
@@ -731,12 +743,24 @@ definition
 					}
 					ELEMENT[at0067] occurrences matches {0..1} matches {    -- Dynamisk spirometri efter bronkdilaterande - Kvalitetsklass FEV1 ATS 2019
 						value matches {
-							DV_ORDINAL matches {*}
+							1|[local::at0133],
+							2|[local::at0134],
+							3|[local::at0135],
+							4|[local::at0136],
+							5|[local::at0137],
+							6|[local::at0138],
+							7|[local::at0139]
 						}
 					}
 					ELEMENT[at0068] occurrences matches {0..1} matches {    -- Dynamisk spirometri efter bronkdilaterande - Kvalitetsklass FVC ATS 2019
 						value matches {
-							DV_ORDINAL matches {*}
+							1|[local::at0140],
+							2|[local::at0141],
+							3|[local::at0142],
+							4|[local::at0143],
+							5|[local::at0144],
+							6|[local::at0145],
+							7|[local::at0146]
 						}
 					}
 					ELEMENT[at0069] occurrences matches {0..1} matches {    -- Dynamisk spirometri efter bronkdilaterande - Differens FEV1 jämfört före bronkdilaterande
@@ -1808,6 +1832,118 @@ ontology
 				>
 				["at0118"] = <
 					text = <"Provokationstest - Resonansfrekvens efter bronkdilaterande">
+					description = <"">
+				>
+				["at0119"] = <
+					text = <"1">
+					description = <"">
+				>
+				["at0120"] = <
+					text = <"2">
+					description = <"">
+				>
+				["at0121"] = <
+					text = <"3">
+					description = <"">
+				>
+				["at0122"] = <
+					text = <"4">
+					description = <"">
+				>
+				["at0123"] = <
+					text = <"5">
+					description = <"">
+				>
+				["at0124"] = <
+					text = <"6">
+					description = <"">
+				>
+				["at0125"] = <
+					text = <"7">
+					description = <"">
+				>
+				["at0126"] = <
+					text = <"1">
+					description = <"">
+				>
+				["at0127"] = <
+					text = <"2">
+					description = <"">
+				>
+				["at0128"] = <
+					text = <"3">
+					description = <"">
+				>
+				["at0129"] = <
+					text = <"4">
+					description = <"">
+				>
+				["at0130"] = <
+					text = <"5">
+					description = <"">
+				>
+				["at0131"] = <
+					text = <"6">
+					description = <"">
+				>
+				["at0132"] = <
+					text = <"7">
+					description = <"">
+				>
+				["at0133"] = <
+					text = <"1">
+					description = <"">
+				>
+				["at0134"] = <
+					text = <"2">
+					description = <"">
+				>
+				["at0135"] = <
+					text = <"3">
+					description = <"">
+				>
+				["at0136"] = <
+					text = <"4">
+					description = <"">
+				>
+				["at0137"] = <
+					text = <"5">
+					description = <"">
+				>
+				["at0138"] = <
+					text = <"6">
+					description = <"">
+				>
+				["at0139"] = <
+					text = <"7">
+					description = <"">
+				>
+				["at0140"] = <
+					text = <"1">
+					description = <"">
+				>
+				["at0141"] = <
+					text = <"2">
+					description = <"">
+				>
+				["at0142"] = <
+					text = <"3">
+					description = <"">
+				>
+				["at0143"] = <
+					text = <"4">
+					description = <"">
+				>
+				["at0144"] = <
+					text = <"5">
+					description = <"">
+				>
+				["at0145"] = <
+					text = <"6">
+					description = <"">
+				>
+				["at0146"] = <
+					text = <"7">
 					description = <"">
 				>
 			>
