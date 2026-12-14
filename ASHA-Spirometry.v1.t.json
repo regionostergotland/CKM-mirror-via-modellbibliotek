@@ -19,9 +19,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-alpha.11",
-      "build_uid" : "2df03d28-6823-4d6b-9041-046d78af93a2",
-      "MD5-CAM-1.0.1" : "18a1a3d963742acf14325891ba426736",
+      "sem_ver" : "1.0.0-alpha.12",
+      "build_uid" : "5604b57d-7981-46fd-801e-28ca0b9dc5ea",
+      "MD5-CAM-1.0.1" : "532de094bf8a50122ac2eae43946494d",
       "PARENT:MD5-CAM-1.0.1" : "BCC9F9AF2C01FAF0258B8743D079C8E7"
     },
     "details" : {
@@ -1062,7 +1062,7 @@
                               "terminologyId" : {
                                 "value" : "local"
                               },
-                              "constraint" : [ "ac0.74" ],
+                              "constraint" : [ "ac0.87" ],
                               "selectedTerminologies" : [ ]
                             } ]
                           } ],
@@ -1320,7 +1320,7 @@
                               "terminologyId" : {
                                 "value" : "local"
                               },
-                              "constraint" : [ "ac0.68" ],
+                              "constraint" : [ "ac0.85" ],
                               "selectedTerminologies" : [ ]
                             } ]
                           } ],
@@ -1539,23 +1539,11 @@
             "code" : "ac0.58",
             "description" : ""
           },
-          "ac0.68" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "(Synthesized)",
-            "code" : "ac0.68",
-            "description" : ""
-          },
           "at0156.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0156.1",
             "text" : "MEP",
             "description" : "Maximal expiratory pressure (MEP) is the maximal expiratory pressure during a forced vital capacity (FVC) maneuver."
-          },
-          "ac0.74" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "(Synthesized)",
-            "code" : "ac0.74",
-            "description" : ""
           },
           "ac0.78" : {
             "@type" : "ARCHETYPE_TERM",
@@ -1579,6 +1567,18 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
             "code" : "ac0.83",
+            "description" : ""
+          },
+          "ac0.85" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "(Synthesized)",
+            "code" : "ac0.85",
+            "description" : ""
+          },
+          "ac0.87" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "(Synthesized)",
+            "code" : "ac0.87",
             "description" : ""
           }
         },
@@ -1589,23 +1589,11 @@
             "code" : "ac0.58",
             "description" : ""
           },
-          "ac0.68" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.68",
-            "description" : ""
-          },
           "at0156.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0156.1",
             "text" : "*MEP (en)",
             "description" : "*Maximal expiratory pressure (MEP) is the maximal expiratory pressure during a forced vital capacity (FVC) maneuver. (en)"
-          },
-          "ac0.74" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.74",
-            "description" : ""
           },
           "ac0.78" : {
             "@type" : "ARCHETYPE_TERM",
@@ -1629,6 +1617,18 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.83",
+            "description" : ""
+          },
+          "ac0.85" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.85",
+            "description" : ""
+          },
+          "ac0.87" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.87",
             "description" : ""
           }
         },
@@ -1639,23 +1639,11 @@
             "code" : "ac0.58",
             "description" : ""
           },
-          "ac0.68" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.68",
-            "description" : ""
-          },
           "at0156.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0156.1",
             "text" : "MEP",
             "description" : "Maksimalt ekspiratorisk trykk (MEP) er det maksimale ekspiratoriske trykket under en forsert vitalkapasitet-manøver (FVC)."
-          },
-          "ac0.74" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.74",
-            "description" : ""
           },
           "ac0.78" : {
             "@type" : "ARCHETYPE_TERM",
@@ -1679,6 +1667,18 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.83",
+            "description" : ""
+          },
+          "ac0.85" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.85",
+            "description" : ""
+          },
+          "ac0.87" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.87",
             "description" : ""
           }
         },
@@ -1689,23 +1689,11 @@
             "code" : "ac0.58",
             "description" : ""
           },
-          "ac0.68" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.68",
-            "description" : ""
-          },
           "at0156.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0156.1",
             "text" : "*MEP (en)",
             "description" : "*Maximal expiratory pressure (MEP) is the maximal expiratory pressure during a forced vital capacity (FVC) maneuver. (en)"
-          },
-          "ac0.74" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.74",
-            "description" : ""
           },
           "ac0.78" : {
             "@type" : "ARCHETYPE_TERM",
@@ -1729,6 +1717,18 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.83",
+            "description" : ""
+          },
+          "ac0.85" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.85",
+            "description" : ""
+          },
+          "ac0.87" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.87",
             "description" : ""
           }
         },
@@ -1739,23 +1739,11 @@
             "code" : "ac0.58",
             "description" : ""
           },
-          "ac0.68" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.68",
-            "description" : ""
-          },
           "at0156.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0156.1",
             "text" : "MEP",
             "description" : "Der maximale Ausatmungsdruck (MEP) ist der maximale Ausatmungsdruck während eines Manövers mit forcierter Vitalkapazität (FVC)."
-          },
-          "ac0.74" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.74",
-            "description" : ""
           },
           "ac0.78" : {
             "@type" : "ARCHETYPE_TERM",
@@ -1779,6 +1767,18 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.83",
+            "description" : ""
+          },
+          "ac0.85" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.85",
+            "description" : ""
+          },
+          "ac0.87" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.87",
             "description" : ""
           }
         }
@@ -2200,6 +2200,26 @@
           "@type" : "VALUE_SET",
           "id" : "ac0.83",
           "members" : [ "at0116", "at0117", "at0118", "at0119" ]
+        },
+        "ac0.84" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.84",
+          "members" : [ "at0081", "at0080" ]
+        },
+        "ac0.85" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.85",
+          "members" : [ "at0081", "at0080" ]
+        },
+        "ac0.86" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.86",
+          "members" : [ "at0152", "at0205", "at0177", "at0178", "at0179" ]
+        },
+        "ac0.87" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.87",
+          "members" : [ "at0152", "at0205", "at0177", "at0178", "at0179" ]
         }
       }
     },
@@ -2773,7 +2793,7 @@
                               "terminologyId" : {
                                 "value" : "local"
                               },
-                              "constraint" : [ "ac0.61" ],
+                              "constraint" : [ "ac0.65" ],
                               "selectedTerminologies" : [ ]
                             } ]
                           } ],
@@ -3274,16 +3294,16 @@
             "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.61" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "(Synthesized)",
-            "code" : "ac0.61",
-            "description" : ""
-          },
           "ac0.63" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
             "code" : "ac0.63",
+            "description" : ""
+          },
+          "ac0.65" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "(Synthesized)",
+            "code" : "ac0.65",
             "description" : ""
           }
         },
@@ -3324,16 +3344,16 @@
             "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.61" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.61",
-            "description" : ""
-          },
           "ac0.63" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.63",
+            "description" : ""
+          },
+          "ac0.65" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.65",
             "description" : ""
           }
         },
@@ -3374,16 +3394,16 @@
             "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.61" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.61",
-            "description" : ""
-          },
           "ac0.63" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.63",
+            "description" : ""
+          },
+          "ac0.65" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.65",
             "description" : ""
           }
         },
@@ -3424,16 +3444,16 @@
             "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.61" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.61",
-            "description" : ""
-          },
           "ac0.63" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.63",
+            "description" : ""
+          },
+          "ac0.65" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.65",
             "description" : ""
           }
         },
@@ -3474,16 +3494,16 @@
             "code" : "ac0.59",
             "description" : ""
           },
-          "ac0.61" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.61",
-            "description" : ""
-          },
           "ac0.63" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.63",
+            "description" : ""
+          },
+          "ac0.65" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.65",
             "description" : ""
           }
         }
@@ -3805,6 +3825,16 @@
           "@type" : "VALUE_SET",
           "id" : "ac0.63",
           "members" : [ "at0081", "at0080" ]
+        },
+        "ac0.64" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.64",
+          "members" : [ "at0152", "at0205", "at0177", "at0178", "at0179" ]
+        },
+        "ac0.65" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.65",
+          "members" : [ "at0152", "at0205", "at0177", "at0178", "at0179" ]
         }
       }
     },
@@ -4637,7 +4667,7 @@
                               "terminologyId" : {
                                 "value" : "local"
                               },
-                              "constraint" : [ "ac0.71" ],
+                              "constraint" : [ "ac0.89" ],
                               "selectedTerminologies" : [ ]
                             } ]
                           } ],
@@ -7166,12 +7196,6 @@
             "code" : "ac0.69",
             "description" : ""
           },
-          "ac0.71" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "(Synthesized)",
-            "code" : "ac0.71",
-            "description" : ""
-          },
           "ac0.73" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
@@ -7218,6 +7242,12 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "(Synthesized)",
             "code" : "ac0.87",
+            "description" : ""
+          },
+          "ac0.89" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "(Synthesized)",
+            "code" : "ac0.89",
             "description" : ""
           }
         },
@@ -7270,12 +7300,6 @@
             "code" : "ac0.69",
             "description" : ""
           },
-          "ac0.71" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.71",
-            "description" : ""
-          },
           "ac0.73" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
@@ -7322,6 +7346,12 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.87",
+            "description" : ""
+          },
+          "ac0.89" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.89",
             "description" : ""
           }
         },
@@ -7374,12 +7404,6 @@
             "code" : "ac0.69",
             "description" : ""
           },
-          "ac0.71" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.71",
-            "description" : ""
-          },
           "ac0.73" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
@@ -7426,6 +7450,12 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.87",
+            "description" : ""
+          },
+          "ac0.89" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.89",
             "description" : ""
           }
         },
@@ -7478,12 +7508,6 @@
             "code" : "ac0.69",
             "description" : ""
           },
-          "ac0.71" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.71",
-            "description" : ""
-          },
           "ac0.73" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
@@ -7530,6 +7554,12 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.87",
+            "description" : ""
+          },
+          "ac0.89" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.89",
             "description" : ""
           }
         },
@@ -7582,12 +7612,6 @@
             "code" : "ac0.69",
             "description" : ""
           },
-          "ac0.71" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "*(Synthesized) (en)",
-            "code" : "ac0.71",
-            "description" : ""
-          },
           "ac0.73" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
@@ -7634,6 +7658,12 @@
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.87",
+            "description" : ""
+          },
+          "ac0.89" : {
+            "@type" : "ARCHETYPE_TERM",
+            "text" : "*(Synthesized) (en)",
+            "code" : "ac0.89",
             "description" : ""
           }
         }
@@ -8075,6 +8105,16 @@
           "@type" : "VALUE_SET",
           "id" : "ac0.87",
           "members" : [ "at0081", "at0080" ]
+        },
+        "ac0.88" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.88",
+          "members" : [ "at0081", "at0080" ]
+        },
+        "ac0.89" : {
+          "@type" : "VALUE_SET",
+          "id" : "ac0.89",
+          "members" : [ "at0081", "at0080" ]
         }
       }
     },
@@ -8157,9 +8197,22 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "d97c72ac380933fea7f26e736651c6d8"
+        "PARENT:MD5-CAM-1.0.1" : "2b72e542c413e31bd879704b12c2a388"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-GENERIC_ENTRY.spirometry_rest.v0",
     "differential" : true,
