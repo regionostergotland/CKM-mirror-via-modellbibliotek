@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"d97c72ac380933fea7f26e736651c6d8">
+		["MD5-CAM-1.0.1"] = <"2b72e542c413e31bd879704b12c2a388">
 		["build_uid"] = <"8a9981d2-a295-3271-b115-1211a4afe293">
 	>
 
@@ -34,7 +34,14 @@ definition
 				items cardinality matches {0..*; unordered} matches {
 					ELEMENT[at0002] occurrences matches {0..1} matches {    -- Kroppspletysmografi - Total lungkapacitet
 						value matches {
-							DV_QUANTITY matches {*}
+							C_DV_QUANTITY <
+								property = <[openehr::129]>
+								list = <
+									["1"] = <
+										units = <"L">
+									>
+								>
+							>
 						}
 					}
 					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Kroppspletysmografi - Vitalkapacitet
@@ -536,12 +543,26 @@ definition
 					}
 					ELEMENT[at0049] occurrences matches {0..1} matches {    -- Impulsoscillometri - Elastisk impedans vid 5 Hertz
 						value matches {
-							DV_QUANTITY matches {*}
+							C_DV_QUANTITY <
+								property = <[openehr::380]>
+								list = <
+									["1"] = <
+										units = <"1">
+									>
+								>
+							>
 						}
 					}
 					ELEMENT[at0050] occurrences matches {0..1} matches {    -- Impulsoscillometri - Elastisk impedans vid 20 Hertz
 						value matches {
-							DV_QUANTITY matches {*}
+							C_DV_QUANTITY <
+								property = <[openehr::380]>
+								list = <
+									["1"] = <
+										units = <"1">
+									>
+								>
+							>
 						}
 					}
 					ELEMENT[at0051] occurrences matches {0..1} matches {    -- Impulsoscillometri efter bronkdilaterande - Impedans vid 5 Hertz (kPa/(l/s))
@@ -558,12 +579,26 @@ definition
 					}
 					ELEMENT[at0052] occurrences matches {0..1} matches {    -- Impulsoscillometri efter bronkdilaterande - Elastisk impedans vid 5 Hertz
 						value matches {
-							DV_QUANTITY matches {*}
+							C_DV_QUANTITY <
+								property = <[openehr::380]>
+								list = <
+									["1"] = <
+										units = <"1">
+									>
+								>
+							>
 						}
 					}
 					ELEMENT[at0053] occurrences matches {0..1} matches {    -- Impulsoscillometri efter bronkdilaterande - Elastisk impedans vid 20 Hertz
 						value matches {
-							DV_QUANTITY matches {*}
+							C_DV_QUANTITY <
+								property = <[openehr::380]>
+								list = <
+									["1"] = <
+										units = <"1">
+									>
+								>
+							>
 						}
 					}
 					ELEMENT[at0054] occurrences matches {0..1} matches {    -- Kvävgasutsköljning MBW - Lung clearance index 5%
