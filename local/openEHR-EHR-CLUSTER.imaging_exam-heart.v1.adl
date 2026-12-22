@@ -17,20 +17,20 @@ language
 				["email"] = <"Strauch.Natalia@mh-hannover.de, leonhardt.darin@mh-hannover.de">
 			>
 		>
-		["nb"] = <
-			language = <[ISO_639-1::nb]>
-			author = <
-				["name"] = <"Vebjørn Arntzen">
-				["organisation"] = <"Oslo University Hospital">
-				["email"] = <"varntzen@ous-hf.no">
-			>
-		>
 		["sv"] = <
 			language = <[ISO_639-1::sv]>
 			author = <
 				["name"] = <"Claudia Ehrentraut">
 				["organisation"] = <"Karolinska University Hospital">
 				["email"] = <"claudia.ehrentraut@regionstockholm.se">
+			>
+		>
+		["nb"] = <
+			language = <[ISO_639-1::nb]>
+			author = <
+				["name"] = <"Vebjørn Arntzen">
+				["organisation"] = <"Oslo University Hospital">
+				["email"] = <"varntzen@ous-hf.no">
 			>
 		>
 	>
@@ -111,7 +111,7 @@ Not to be used to record details related to the overall findings, context or tec
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"17c583028f42472d31992c45b1defc94">
+		["MD5-CAM-1.0.1"] = <"3eb7c000dd7d9c530ecb0ffe2cb29c29">
 		["build_uid"] = <"3677e97d-c5d0-483c-a291-474e45b3b4eb">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"1.1.3">
@@ -627,27 +627,27 @@ ontology
 				>
 				["at0.1"] = <
 					text = <"Aortic root end diastolic diameter at sinuses of Valsalva level">
-					description = <"">
+					description = <"Measured end diastolic diameter of the aortic root at the sinuses of Valsalva level.">
 				>
 				["at0.2"] = <
 					text = <"Ascending aorta end diastolic diameter">
-					description = <"">
+					description = <"Measured end diastolic diameter of the ascending aorta.">
 				>
 				["at0.3"] = <
 					text = <"Aortic valve systolic area">
-					description = <"">
+					description = <"Measured systolic area of the aortic valve.">
 				>
 				["at0.4"] = <
 					text = <"Aortic valve systolic mean pressure gradient">
-					description = <"">
+					description = <"Measured systolic mean pressure gradient of the aortic valve.">
 				>
 				["at0.5"] = <
 					text = <"Aortic valve systolic peak velocity">
-					description = <"">
+					description = <"Measured systolic peak velocity of the aortic valve.">
 				>
 				["at0.6"] = <
 					text = <"Aortic valve systolic velocity time integral">
-					description = <"">
+					description = <"Measured systolic velocity time integral of the aortic valve.">
 				>
 				["at0.7"] = <
 					text = <"Mitral valve diastolic E/e'-ratio">
@@ -832,27 +832,27 @@ ontology
 				>
 				["at0.1"] = <
 					text = <"*Aortic root end diastolic diameter at sinuses of Valsalva level (en)">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the aortic root at the sinuses of Valsalva level. (en)">
 				>
 				["at0.2"] = <
 					text = <"*Ascending aorta end diastolic diameter (en)">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the ascending aorta. (en)">
 				>
 				["at0.3"] = <
 					text = <"*Aortic valve systolic area (en)">
-					description = <"">
+					description = <"*Measured systolic area of the aortic valve. (en)">
 				>
 				["at0.4"] = <
 					text = <"*Aortic valve systolic mean pressure gradient (en)">
-					description = <"">
+					description = <"*Measured systolic mean pressure gradient of the aortic valve. (en)">
 				>
 				["at0.5"] = <
 					text = <"*Aortic valve systolic peak velocity (en)">
-					description = <"">
+					description = <"*Measured systolic peak velocity of the aortic valve. (en)">
 				>
 				["at0.6"] = <
 					text = <"*Aortic valve systolic velocity time integral (en)">
-					description = <"">
+					description = <"*Measured systolic velocity time integral of the aortic valve. (en)">
 				>
 				["at0.7"] = <
 					text = <"*Mitral valve diastolic E/e'-ratio (en)">
@@ -1037,27 +1037,27 @@ ontology
 				>
 				["at0.1"] = <
 					text = <"*Aortic root end diastolic diameter at sinuses of Valsalva level (en)">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the aortic root at the sinuses of Valsalva level. (en)">
 				>
 				["at0.2"] = <
 					text = <"*Ascending aorta end diastolic diameter (en)">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the ascending aorta. (en)">
 				>
 				["at0.3"] = <
 					text = <"*Aortic valve systolic area (en)">
-					description = <"">
+					description = <"*Measured systolic area of the aortic valve. (en)">
 				>
 				["at0.4"] = <
 					text = <"*Aortic valve systolic mean pressure gradient (en)">
-					description = <"">
+					description = <"*Measured systolic mean pressure gradient of the aortic valve. (en)">
 				>
 				["at0.5"] = <
 					text = <"*Aortic valve systolic peak velocity (en)">
-					description = <"">
+					description = <"*Measured systolic peak velocity of the aortic valve. (en)">
 				>
 				["at0.6"] = <
 					text = <"*Aortic valve systolic velocity time integral (en)">
-					description = <"">
+					description = <"*Measured systolic velocity time integral of the aortic valve. (en)">
 				>
 				["at0.7"] = <
 					text = <"*Mitral valve diastolic E/e'-ratio (en)">
@@ -1242,27 +1242,27 @@ ontology
 				>
 				["at0.1"] = <
 					text = <"Aortic root end diastolic diameter at sinuses of Valsalva level">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the aortic root at the sinuses of Valsalva level. (en)">
 				>
 				["at0.2"] = <
 					text = <"Ascending aorta end diastolic diameter">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the ascending aorta. (en)">
 				>
 				["at0.3"] = <
 					text = <"Aortic valve systolic area">
-					description = <"">
+					description = <"*Measured systolic area of the aortic valve. (en)">
 				>
 				["at0.4"] = <
 					text = <"Aortic valve systolic mean pressure gradient">
-					description = <"">
+					description = <"*Measured systolic mean pressure gradient of the aortic valve. (en)">
 				>
 				["at0.5"] = <
 					text = <"Aortic valve systolic peak velocity">
-					description = <"">
+					description = <"*Measured systolic peak velocity of the aortic valve. (en)">
 				>
 				["at0.6"] = <
 					text = <"Aortic valve systolic velocity time integral">
-					description = <"">
+					description = <"*Measured systolic velocity time integral of the aortic valve. (en)">
 				>
 				["at0.7"] = <
 					text = <"Mitral valve diastolic E/e'-ratio">
