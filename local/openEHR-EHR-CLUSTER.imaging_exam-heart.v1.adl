@@ -111,7 +111,7 @@ Not to be used to record details related to the overall findings, context or tec
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"3eb7c000dd7d9c530ecb0ffe2cb29c29">
+		["MD5-CAM-1.0.1"] = <"0379ccb0101c9bd3658486da49e123b1">
 		["build_uid"] = <"3677e97d-c5d0-483c-a291-474e45b3b4eb">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"1.1.3">
@@ -553,7 +553,7 @@ definition
 					>
 				}
 			}
-			ELEMENT[at0.33] occurrences matches {0..1} matches {    -- Right ventricular basal end diastolic diameter
+			ELEMENT[at0.33] occurrences matches {0..1} matches {    -- Right ventricular end diastolic basal diameter
 				value matches {
 					C_DV_QUANTITY <
 						property = <[openehr::122]>
@@ -565,7 +565,7 @@ definition
 					>
 				}
 			}
-			ELEMENT[at0.34] occurrences matches {0..1} matches {    -- Right ventricular basal end diastolic diameter indexed
+			ELEMENT[at0.34] occurrences matches {0..1} matches {    -- Right ventricular end diastolic basal diameter indexed
 				value matches {
 					C_DV_QUANTITY <
 						property = <[openehr::122]>
@@ -651,127 +651,127 @@ ontology
 				>
 				["at0.7"] = <
 					text = <"Mitral valve diastolic E/e'-ratio">
-					description = <"">
+					description = <"Measured diastolic E/e'-ratio of the mitral valve.">
 				>
 				["at0.8"] = <
 					text = <"Interventricular septum end diastolic thickness">
-					description = <"">
+					description = <"Measured end diastolic thickness of the interventricular septum.">
 				>
 				["at0.9"] = <
 					text = <"Mitral valve lateral annulus diastolic E-prime wave peak velocity">
-					description = <"">
+					description = <"Measured diastolic E-prime wave peak velocity of the mitral valve lateral annulus.">
 				>
 				["at0.10"] = <
 					text = <"Left atrial end systolic volume">
-					description = <"">
+					description = <"Measured end systolic volume of the left atrium.">
 				>
 				["at0.11"] = <
 					text = <"Left atrial end systolic volume indexed">
-					description = <"">
+					description = <"Measured end systolic volume of the left atrium, indexed by BSA.">
 				>
 				["at0.12"] = <
 					text = <"Left ventricular ejection fraction">
-					description = <"">
+					description = <"Measured ejection fraction of the left ventricle.">
 				>
 				["at0.13"] = <
 					text = <"Left ventricular systolic global longitudinal strain">
-					description = <"">
+					description = <"Measured systolic global longitudinal strain of the left ventricle.">
 				>
 				["at0.14"] = <
 					text = <"Left ventricular end diastolic internal diameter">
-					description = <"">
+					description = <"Measured end diastolic internal diameter of the left ventricle.">
 				>
 				["at0.15"] = <
 					text = <"Left ventricular end diastolic internal diameter indexed">
-					description = <"">
+					description = <"Measured end diastolic internal diameter of the left ventricle, indexed by BSA.">
 				>
 				["at0.16"] = <
 					text = <"Left ventricular end diastolic mass">
-					description = <"">
+					description = <"Measured end diastolic mass of the left ventricle.">
 				>
 				["at0.17"] = <
 					text = <"Left ventricular end diastolic mass indexed">
-					description = <"">
+					description = <"Measured end diastolic mass of the left ventricle, indexed by BSA.">
 				>
 				["at0.18"] = <
 					text = <"Left ventricular outflow tract systolic diameter">
-					description = <"">
+					description = <"Measured systolic diameter of the left ventricular outflow tract.">
 				>
 				["at0.19"] = <
 					text = <"Left ventricular outflow tract systolic stroke volume">
-					description = <"">
+					description = <"Measured systolic stroke volume of the left ventricular outflow tract.">
 				>
 				["at0.20"] = <
 					text = <"Left ventricular outflow tract systolic velocity time integral">
-					description = <"">
+					description = <"Measured systolic velocity time integral of the left ventricular outflow tract.">
 				>
 				["at0.21"] = <
 					text = <"Left ventricular posterior wall end diastolic thickness">
-					description = <"">
+					description = <"Measured diastolic thickness of the left ventricular posterior wall.">
 				>
 				["at0.22"] = <
 					text = <"Left ventricular end diastolic volume">
-					description = <"">
+					description = <"Measured end diastolic volume of the left ventricle.">
 				>
 				["at0.23"] = <
 					text = <"Left ventricular end diastolic volume indexed">
-					description = <"">
+					description = <"Measured end diastolic volume of the left ventricle, indexed by BSA.">
 				>
 				["at0.24"] = <
 					text = <"Mitral valve diastolic A-wave peak velocity">
-					description = <"">
+					description = <"Measured diastolic A-wave peak velocity of the mitral valve.">
 				>
 				["at0.25"] = <
 					text = <"Mitral valve diastolic E-wave peak velocity">
-					description = <"">
+					description = <"Measured diastolic E-wave peak velocity of the mitral valve.">
 				>
 				["at0.27"] = <
 					text = <"Mitral valve diastolic E/A-ratio">
-					description = <"">
+					description = <"Measured diastolic E/A-ratio of the mitral valve.">
 				>
 				["at0.28"] = <
 					text = <"Pulmonary artery systolic pressure">
-					description = <"">
+					description = <"Measured systolic pressure of the pulmonary artery.">
 				>
 				["at0.29"] = <
 					text = <"Right atrial systolic area">
-					description = <"">
+					description = <"Measured systolic area of the right atrium.">
 				>
 				["at0.30"] = <
 					text = <"Right atrial estimated pressure">
-					description = <"">
+					description = <"Estimated pressure of the right atrium.">
 				>
 				["at0.31"] = <
 					text = <"Right atrial end systolic volume">
-					description = <"">
+					description = <"Measured end systolic volume of the right atrium.">
 				>
 				["at0.32"] = <
 					text = <"Right atrial end systolic volume indexed">
-					description = <"">
+					description = <"Measured end systolic volume of the right atrium, indexed by BSA.">
 				>
 				["at0.33"] = <
-					text = <"Right ventricular basal end diastolic diameter">
-					description = <"">
+					text = <"Right ventricular end diastolic basal diameter">
+					description = <"Measured diastolic diameter of the right ventricular basal end.">
 				>
 				["at0.34"] = <
-					text = <"Right ventricular basal end diastolic diameter indexed">
-					description = <"">
+					text = <"Right ventricular end diastolic basal diameter indexed">
+					description = <"Measured diastolic diameter of the right ventricular basal end, indexed by BSA.">
 				>
 				["at0.35"] = <
 					text = <"Right ventricular proximal outflow tract end diastolic diameter">
-					description = <"">
+					description = <"Measured end diastolic diameter of the right ventricular proximal outflow tract.">
 				>
 				["at0.36"] = <
 					text = <"Mitral valve septal annulus diastolic E-prime wave peak velocity">
-					description = <"">
+					description = <"Measured diastolic E-prime wave peak velocity of the mitral valve septal annulus.">
 				>
 				["at0.37"] = <
 					text = <"Tricuspid annular plane systolic excursion">
-					description = <"">
+					description = <"Measured systolic excursion of the tricuspid annular plane.">
 				>
 				["at0.38"] = <
 					text = <"Tricuspid valve systolic regurgitant peak velocity">
-					description = <"">
+					description = <"Measured systolic regurgitant peak velocity of the tricuspid valve.">
 				>
 				["at0001.1"] = <
 					text = <"Body structure">
@@ -780,7 +780,7 @@ ontology
 				>
 				["at0.39"] = <
 					text = <"Left ventricular end systolic volume">
-					description = <"">
+					description = <"Measured end systolic volume of the left ventricle.">
 				>
 				["at0.40"] = <
 					text = <"Heart">
@@ -856,127 +856,127 @@ ontology
 				>
 				["at0.7"] = <
 					text = <"*Mitral valve diastolic E/e'-ratio (en)">
-					description = <"">
+					description = <"*Measured diastolic E/e'-ratio of the mitral valve. (en)">
 				>
 				["at0.8"] = <
 					text = <"*Interventricular septum end diastolic thickness (en)">
-					description = <"">
+					description = <"*Measured end diastolic thickness of the interventricular septum. (en)">
 				>
 				["at0.9"] = <
 					text = <"*Mitral valve lateral annulus diastolic E-prime wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic E-prime wave peak velocity of the mitral valve lateral annulus. (en)">
 				>
 				["at0.10"] = <
 					text = <"*Left atrial end systolic volume (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the left atrium. (en)">
 				>
 				["at0.11"] = <
 					text = <"*Left atrial end systolic volume indexed (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the left atrium, indexed by BSA. (en)">
 				>
 				["at0.12"] = <
 					text = <"*Left ventricular ejection fraction (en)">
-					description = <"">
+					description = <"*Measured ejection fraction of the left ventricle. (en)">
 				>
 				["at0.13"] = <
 					text = <"*Left ventricular systolic global longitudinal strain (en)">
-					description = <"">
+					description = <"*Measured systolic global longitudinal strain of the left ventricle. (en)">
 				>
 				["at0.14"] = <
 					text = <"*Left ventricular end diastolic internal diameter (en)">
-					description = <"">
+					description = <"*Measured end diastolic internal diameter of the left ventricle. (en)">
 				>
 				["at0.15"] = <
 					text = <"*Left ventricular end diastolic internal diameter indexed (en)">
-					description = <"">
+					description = <"*Measured end diastolic internal diameter of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.16"] = <
 					text = <"*Left ventricular end diastolic mass (en)">
-					description = <"">
+					description = <"*Measured end diastolic mass of the left ventricle. (en)">
 				>
 				["at0.17"] = <
 					text = <"*Left ventricular end diastolic mass indexed (en)">
-					description = <"">
+					description = <"*Measured end diastolic mass of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.18"] = <
 					text = <"*Left ventricular outflow tract systolic diameter (en)">
-					description = <"">
+					description = <"*Measured systolic diameter of the left ventricular outflow tract. (en)">
 				>
 				["at0.19"] = <
 					text = <"*Left ventricular outflow tract systolic stroke volume (en)">
-					description = <"">
+					description = <"*Measured systolic stroke volume of the left ventricular outflow tract. (en)">
 				>
 				["at0.20"] = <
 					text = <"*Left ventricular outflow tract systolic velocity time integral (en)">
-					description = <"">
+					description = <"*Measured systolic velocity time integral of the left ventricular outflow tract. (en)">
 				>
 				["at0.21"] = <
 					text = <"*Left ventricular posterior wall end diastolic thickness (en)">
-					description = <"">
+					description = <"*Measured diastolic thickness of the left ventricular posterior wall. (en)">
 				>
 				["at0.22"] = <
 					text = <"*Left ventricular end diastolic volume (en)">
-					description = <"">
+					description = <"*Measured end diastolic volume of the left ventricle. (en)">
 				>
 				["at0.23"] = <
 					text = <"*Left ventricular end diastolic volume indexed (en)">
-					description = <"">
+					description = <"*Measured end diastolic volume of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.24"] = <
 					text = <"*Mitral valve diastolic A-wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic A-wave peak velocity of the mitral valve. (en)">
 				>
 				["at0.25"] = <
 					text = <"*Mitral valve diastolic E-wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic E-wave peak velocity of the mitral valve. (en)">
 				>
 				["at0.27"] = <
 					text = <"*Mitral valve diastolic E/A-ratio (en)">
-					description = <"">
+					description = <"*Measured diastolic E/A-ratio of the mitral valve. (en)">
 				>
 				["at0.28"] = <
 					text = <"*Pulmonary artery systolic pressure (en)">
-					description = <"">
+					description = <"*Measured systolic pressure of the pulmonary artery. (en)">
 				>
 				["at0.29"] = <
 					text = <"*Right atrial systolic area (en)">
-					description = <"">
+					description = <"*Measured systolic area of the right atrium. (en)">
 				>
 				["at0.30"] = <
 					text = <"*Right atrial estimated pressure (en)">
-					description = <"">
+					description = <"*Estimated pressure of the right atrium. (en)">
 				>
 				["at0.31"] = <
 					text = <"*Right atrial end systolic volume (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the right atrium. (en)">
 				>
 				["at0.32"] = <
 					text = <"*Right atrial end systolic volume indexed (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the right atrium, indexed by BSA. (en)">
 				>
 				["at0.33"] = <
-					text = <"*Right ventricular basal end diastolic diameter (en)">
-					description = <"">
+					text = <"*Right ventricular end diastolic basal diameter (en)">
+					description = <"*Measured diastolic diameter of the right ventricular basal end. (en)">
 				>
 				["at0.34"] = <
-					text = <"*Right ventricular basal end diastolic diameter indexed (en)">
-					description = <"">
+					text = <"*Right ventricular end diastolic basal diameter indexed (en)">
+					description = <"*Measured diastolic diameter of the right ventricular basal end, indexed by BSA. (en)">
 				>
 				["at0.35"] = <
 					text = <"*Right ventricular proximal outflow tract end diastolic diameter (en)">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the right ventricular proximal outflow tract. (en)">
 				>
 				["at0.36"] = <
 					text = <"*Mitral valve septal annulus diastolic E-prime wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic E-prime wave peak velocity of the mitral valve septal annulus. (en)">
 				>
 				["at0.37"] = <
 					text = <"*Tricuspid annular plane systolic excursion (en)">
-					description = <"">
+					description = <"*Measured systolic excursion of the tricuspid annular plane. (en)">
 				>
 				["at0.38"] = <
 					text = <"*Tricuspid valve systolic regurgitant peak velocity (en)">
-					description = <"">
+					description = <"*Measured systolic regurgitant peak velocity of the tricuspid valve. (en)">
 				>
 				["at0001.1"] = <
 					text = <"Kroppsstruktur">
@@ -985,7 +985,7 @@ ontology
 				>
 				["at0.39"] = <
 					text = <"*Left ventricular end systolic volume (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the left ventricle. (en)">
 				>
 				["at0.40"] = <
 					text = <"*Heart (en)">
@@ -1061,127 +1061,127 @@ ontology
 				>
 				["at0.7"] = <
 					text = <"*Mitral valve diastolic E/e'-ratio (en)">
-					description = <"">
+					description = <"*Measured diastolic E/e'-ratio of the mitral valve. (en)">
 				>
 				["at0.8"] = <
 					text = <"*Interventricular septum end diastolic thickness (en)">
-					description = <"">
+					description = <"*Measured end diastolic thickness of the interventricular septum. (en)">
 				>
 				["at0.9"] = <
 					text = <"*Mitral valve lateral annulus diastolic E-prime wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic E-prime wave peak velocity of the mitral valve lateral annulus. (en)">
 				>
 				["at0.10"] = <
 					text = <"*Left atrial end systolic volume (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the left atrium. (en)">
 				>
 				["at0.11"] = <
 					text = <"*Left atrial end systolic volume indexed (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the left atrium, indexed by BSA. (en)">
 				>
 				["at0.12"] = <
 					text = <"*Left ventricular ejection fraction (en)">
-					description = <"">
+					description = <"*Measured ejection fraction of the left ventricle. (en)">
 				>
 				["at0.13"] = <
 					text = <"*Left ventricular systolic global longitudinal strain (en)">
-					description = <"">
+					description = <"*Measured systolic global longitudinal strain of the left ventricle. (en)">
 				>
 				["at0.14"] = <
 					text = <"*Left ventricular end diastolic internal diameter (en)">
-					description = <"">
+					description = <"*Measured end diastolic internal diameter of the left ventricle. (en)">
 				>
 				["at0.15"] = <
 					text = <"*Left ventricular end diastolic internal diameter indexed (en)">
-					description = <"">
+					description = <"*Measured end diastolic internal diameter of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.16"] = <
 					text = <"*Left ventricular end diastolic mass (en)">
-					description = <"">
+					description = <"*Measured end diastolic mass of the left ventricle. (en)">
 				>
 				["at0.17"] = <
 					text = <"*Left ventricular end diastolic mass indexed (en)">
-					description = <"">
+					description = <"*Measured end diastolic mass of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.18"] = <
 					text = <"*Left ventricular outflow tract systolic diameter (en)">
-					description = <"">
+					description = <"*Measured systolic diameter of the left ventricular outflow tract. (en)">
 				>
 				["at0.19"] = <
 					text = <"*Left ventricular outflow tract systolic stroke volume (en)">
-					description = <"">
+					description = <"*Measured systolic stroke volume of the left ventricular outflow tract. (en)">
 				>
 				["at0.20"] = <
 					text = <"*Left ventricular outflow tract systolic velocity time integral (en)">
-					description = <"">
+					description = <"*Measured systolic velocity time integral of the left ventricular outflow tract. (en)">
 				>
 				["at0.21"] = <
 					text = <"*Left ventricular posterior wall end diastolic thickness (en)">
-					description = <"">
+					description = <"*Measured diastolic thickness of the left ventricular posterior wall. (en)">
 				>
 				["at0.22"] = <
 					text = <"*Left ventricular end diastolic volume (en)">
-					description = <"">
+					description = <"*Measured end diastolic volume of the left ventricle. (en)">
 				>
 				["at0.23"] = <
 					text = <"*Left ventricular end diastolic volume indexed (en)">
-					description = <"">
+					description = <"*Measured end diastolic volume of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.24"] = <
 					text = <"*Mitral valve diastolic A-wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic A-wave peak velocity of the mitral valve. (en)">
 				>
 				["at0.25"] = <
 					text = <"*Mitral valve diastolic E-wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic E-wave peak velocity of the mitral valve. (en)">
 				>
 				["at0.27"] = <
 					text = <"*Mitral valve diastolic E/A-ratio (en)">
-					description = <"">
+					description = <"*Measured diastolic E/A-ratio of the mitral valve. (en)">
 				>
 				["at0.28"] = <
 					text = <"*Pulmonary artery systolic pressure (en)">
-					description = <"">
+					description = <"*Measured systolic pressure of the pulmonary artery. (en)">
 				>
 				["at0.29"] = <
 					text = <"*Right atrial systolic area (en)">
-					description = <"">
+					description = <"*Measured systolic area of the right atrium. (en)">
 				>
 				["at0.30"] = <
 					text = <"*Right atrial estimated pressure (en)">
-					description = <"">
+					description = <"*Estimated pressure of the right atrium. (en)">
 				>
 				["at0.31"] = <
 					text = <"*Right atrial end systolic volume (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the right atrium. (en)">
 				>
 				["at0.32"] = <
 					text = <"*Right atrial end systolic volume indexed (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the right atrium, indexed by BSA. (en)">
 				>
 				["at0.33"] = <
-					text = <"*Right ventricular basal end diastolic diameter (en)">
-					description = <"">
+					text = <"*Right ventricular end diastolic basal diameter (en)">
+					description = <"*Measured diastolic diameter of the right ventricular basal end. (en)">
 				>
 				["at0.34"] = <
-					text = <"*Right ventricular basal end diastolic diameter indexed (en)">
-					description = <"">
+					text = <"*Right ventricular end diastolic basal diameter indexed (en)">
+					description = <"*Measured diastolic diameter of the right ventricular basal end, indexed by BSA. (en)">
 				>
 				["at0.35"] = <
 					text = <"*Right ventricular proximal outflow tract end diastolic diameter (en)">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the right ventricular proximal outflow tract. (en)">
 				>
 				["at0.36"] = <
 					text = <"*Mitral valve septal annulus diastolic E-prime wave peak velocity (en)">
-					description = <"">
+					description = <"*Measured diastolic E-prime wave peak velocity of the mitral valve septal annulus. (en)">
 				>
 				["at0.37"] = <
 					text = <"*Tricuspid annular plane systolic excursion (en)">
-					description = <"">
+					description = <"*Measured systolic excursion of the tricuspid annular plane. (en)">
 				>
 				["at0.38"] = <
 					text = <"*Tricuspid valve systolic regurgitant peak velocity (en)">
-					description = <"">
+					description = <"*Measured systolic regurgitant peak velocity of the tricuspid valve. (en)">
 				>
 				["at0001.1"] = <
 					text = <"Körperstruktur">
@@ -1190,7 +1190,7 @@ ontology
 				>
 				["at0.39"] = <
 					text = <"*Left ventricular end systolic volume (en)">
-					description = <"">
+					description = <"*Measured end systolic volume of the left ventricle. (en)">
 				>
 				["at0.40"] = <
 					text = <"*Heart (en)">
@@ -1266,127 +1266,127 @@ ontology
 				>
 				["at0.7"] = <
 					text = <"Mitral valve diastolic E/e'-ratio">
-					description = <"">
+					description = <"*Measured diastolic E/e'-ratio of the mitral valve. (en)">
 				>
 				["at0.8"] = <
 					text = <"Interventricular septum end diastolic thickness">
-					description = <"">
+					description = <"*Measured end diastolic thickness of the interventricular septum. (en)">
 				>
 				["at0.9"] = <
 					text = <"Mitral valve lateral annulus diastolic E-prime wave peak velocity">
-					description = <"">
+					description = <"*Measured diastolic E-prime wave peak velocity of the mitral valve lateral annulus. (en)">
 				>
 				["at0.10"] = <
 					text = <"Left atrial end systolic volume">
-					description = <"">
+					description = <"*Measured end systolic volume of the left atrium. (en)">
 				>
 				["at0.11"] = <
 					text = <"Left atrial end systolic volume indexed">
-					description = <"">
+					description = <"*Measured end systolic volume of the left atrium, indexed by BSA. (en)">
 				>
 				["at0.12"] = <
 					text = <"Left ventricular ejection fraction">
-					description = <"">
+					description = <"*Measured ejection fraction of the left ventricle. (en)">
 				>
 				["at0.13"] = <
 					text = <"Left ventricular systolic global longitudinal strain">
-					description = <"">
+					description = <"*Measured systolic global longitudinal strain of the left ventricle. (en)">
 				>
 				["at0.14"] = <
 					text = <"Left ventricular end diastolic internal diameter">
-					description = <"">
+					description = <"*Measured end diastolic internal diameter of the left ventricle. (en)">
 				>
 				["at0.15"] = <
 					text = <"Left ventricular end diastolic internal diameter indexed">
-					description = <"">
+					description = <"*Measured end diastolic internal diameter of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.16"] = <
 					text = <"Left ventricular end diastolic mass">
-					description = <"">
+					description = <"*Measured end diastolic mass of the left ventricle. (en)">
 				>
 				["at0.17"] = <
 					text = <"Left ventricular end diastolic mass indexed">
-					description = <"">
+					description = <"*Measured end diastolic mass of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.18"] = <
 					text = <"Left ventricular outflow tract systolic diameter">
-					description = <"">
+					description = <"*Measured systolic diameter of the left ventricular outflow tract. (en)">
 				>
 				["at0.19"] = <
 					text = <"Left ventricular outflow tract systolic stroke volume">
-					description = <"">
+					description = <"*Measured systolic stroke volume of the left ventricular outflow tract. (en)">
 				>
 				["at0.20"] = <
 					text = <"Left ventricular outflow tract systolic velocity time integral">
-					description = <"">
+					description = <"*Measured systolic velocity time integral of the left ventricular outflow tract. (en)">
 				>
 				["at0.21"] = <
 					text = <"Left ventricular posterior wall end diastolic thickness">
-					description = <"">
+					description = <"*Measured diastolic thickness of the left ventricular posterior wall. (en)">
 				>
 				["at0.22"] = <
 					text = <"Left ventricular end diastolic volume">
-					description = <"">
+					description = <"*Measured end diastolic volume of the left ventricle. (en)">
 				>
 				["at0.23"] = <
 					text = <"Left ventricular end diastolic volume indexed">
-					description = <"">
+					description = <"*Measured end diastolic volume of the left ventricle, indexed by BSA. (en)">
 				>
 				["at0.24"] = <
 					text = <"Mitral valve diastolic A-wave peak velocity">
-					description = <"">
+					description = <"*Measured diastolic A-wave peak velocity of the mitral valve. (en)">
 				>
 				["at0.25"] = <
 					text = <"Mitral valve diastolic E-wave peak velocity">
-					description = <"">
+					description = <"*Measured diastolic E-wave peak velocity of the mitral valve. (en)">
 				>
 				["at0.27"] = <
 					text = <"Mitral valve diastolic E/A-ratio">
-					description = <"">
+					description = <"*Measured diastolic E/A-ratio of the mitral valve. (en)">
 				>
 				["at0.28"] = <
 					text = <"Pulmonary artery systolic pressure">
-					description = <"">
+					description = <"*Measured systolic pressure of the pulmonary artery. (en)">
 				>
 				["at0.29"] = <
 					text = <"Right atrial systolic area">
-					description = <"">
+					description = <"*Measured systolic area of the right atrium. (en)">
 				>
 				["at0.30"] = <
 					text = <"Right atrial estimated pressure">
-					description = <"">
+					description = <"*Estimated pressure of the right atrium. (en)">
 				>
 				["at0.31"] = <
 					text = <"Right atrial end systolic volume">
-					description = <"">
+					description = <"*Measured end systolic volume of the right atrium. (en)">
 				>
 				["at0.32"] = <
 					text = <"Right atrial end systolic volume indexed">
-					description = <"">
+					description = <"*Measured end systolic volume of the right atrium, indexed by BSA. (en)">
 				>
 				["at0.33"] = <
-					text = <"Right ventricular basal end diastolic diameter">
-					description = <"">
+					text = <"*Right ventricular end diastolic basal diameter (en)">
+					description = <"*Measured diastolic diameter of the right ventricular basal end. (en)">
 				>
 				["at0.34"] = <
-					text = <"Right ventricular basal end diastolic diameter indexed">
-					description = <"">
+					text = <"*Right ventricular end diastolic basal diameter indexed (en)">
+					description = <"*Measured diastolic diameter of the right ventricular basal end, indexed by BSA. (en)">
 				>
 				["at0.35"] = <
 					text = <"Right ventricular proximal outflow tract end diastolic diameter">
-					description = <"">
+					description = <"*Measured end diastolic diameter of the right ventricular proximal outflow tract. (en)">
 				>
 				["at0.36"] = <
 					text = <"Mitral valve septal annulus diastolic E-prime wave peak velocity">
-					description = <"">
+					description = <"*Measured diastolic E-prime wave peak velocity of the mitral valve septal annulus. (en)">
 				>
 				["at0.37"] = <
 					text = <"Tricuspid annular plane systolic excursion">
-					description = <"">
+					description = <"*Measured systolic excursion of the tricuspid annular plane. (en)">
 				>
 				["at0.38"] = <
 					text = <"Tricuspid valve systolic regurgitant peak velocity">
-					description = <"">
+					description = <"*Measured systolic regurgitant peak velocity of the tricuspid valve. (en)">
 				>
 				["at0001.1"] = <
 					text = <"Kroppsstruktur">
@@ -1395,7 +1395,7 @@ ontology
 				>
 				["at0.39"] = <
 					text = <"Left ventricular end systolic volume">
-					description = <"">
+					description = <"*Measured end systolic volume of the left ventricle. (en)">
 				>
 				["at0.40"] = <
 					text = <"Heart">
